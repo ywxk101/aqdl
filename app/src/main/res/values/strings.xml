@@ -1,0 +1,211 @@
+<resources>
+    <string name="app_name">QDL 刷机工具</string>
+
+    <string name="nav_flash">线刷</string>
+    <string name="nav_device">分区解锁</string>
+    <string name="nav_logs">实时日志</string>
+    <string name="nav_settings">设置</string>
+
+    <string name="status_disconnected">未连接目标设备</string>
+    <string name="status_perm_needed">需要 USB 权限</string>
+    <string name="status_edl_ready">9008 EDL 就绪</string>
+    <string name="status_firehose_ready">Firehose 已就绪</string>
+    <string name="status_fastboot_ready">Fastboot 已就绪</string>
+    <string name="status_busy">正在执行任务</string>
+    <string name="status_error">检测到错误</string>
+    <string name="rootless_badge">免 Root USB Host</string>
+    <string name="btn_refresh_usb">扫描 USB</string>
+    <string name="btn_grant_usb">授权 USB 访问</string>
+    <string name="btn_connect_handshake">握手并读取分区表</string>
+    <string name="btn_cancel">取消</string>
+    <string name="btn_confirm">确认执行</string>
+    <string name="btn_dismiss">关闭</string>
+    <string name="btn_view_logs">查看日志</string>
+
+    <string name="hero_title">手机对手机 QDL 线刷桥</string>
+    <string name="hero_subtitle">通过 Type-C OTG 线连接处于 9008 (EDL) 或 Fastboot 模式的目标手机，全程无需 Root。</string>
+    <string name="device_vid_pid">VID/PID</string>
+    <string name="device_driver">匹配驱动</string>
+    <string name="device_protocol">传输协议</string>
+    <string name="device_storage">闪存类型</string>
+    <string name="device_hwid">SoC HWID</string>
+    <string name="device_serial">序列号</string>
+    <string name="no_device_tip">请使用支持数据传输的 OTG 线连接目标手机。高通机型可同时按住音量+与音量-接入进入 9008 模式。</string>
+
+    <string name="section_firmware">固件包与文件选择</string>
+    <string name="btn_pick_folder">一键选择固件目录</string>
+    <string name="btn_pick_programmer">选择引导文件</string>
+    <string name="btn_pick_rawprogram">选择 XML 文件</string>
+    <string name="programmer_label">Firehose 引导文件</string>
+    <string name="programmer_missing">未选择（9008 线刷必需）</string>
+    <string name="xml_manifest_label">XML 烧录清单 (rawprogram / patch)</string>
+    <string name="xml_manifest_missing">未选择（可从目录自动扫描或单独选取）</string>
+    <string name="xml_files_section_title">已选 XML 文件列表（可自由勾选）</string>
+    <string name="xml_images_count">%1$d 个镜像 · %2$d 条补丁</string>
+    <string name="btn_one_click_flash">一键自动化线刷</string>
+    <string name="btn_flash_selected">仅烧录选中项 (%1$d)</string>
+    <string name="empty_firmware_tip">可点击“一键选择固件目录”，或分别单独选择引导文件 (.elf/.mbn) 与 rawprogram*.xml / patch*.xml 文件。</string>
+    <string name="bind_image_hint">关联镜像</string>
+    <string name="sparse_tag">SPARSE 稀疏</string>
+    <string name="verified_tag">SHA-256 校验通过</string>
+    <string name="missing_tag">未绑定镜像</string>
+    <string name="btn_open_xml_manifest">分区清单窗口 (%1$d)</string>
+    <string name="xml_window_title">XML 烧录清单与分区勾选</string>
+    <string name="xml_window_select_all">全选</string>
+    <string name="xml_window_select_none">全不选</string>
+    <string name="xml_window_select_bound">仅选已关联</string>
+    <string name="xml_window_load_sample">生成模拟 XML 清单</string>
+    <string name="xml_window_search_hint">筛选分区名或文件名…</string>
+    <string name="xml_window_patches_header">附带 XML 补丁指令 (%1$d)</string>
+    <string name="xml_window_selected_summary">已勾选 %1$d / %2$d 项</string>
+
+    <string name="dry_run_title">模拟空刷测试开关</string>
+    <string name="dry_run_desc">无需连接真实目标手机，全流程演练 Sahara/Firehose/Fastboot 协议、稀疏镜像解包与 SHA-256 校验，不写入任何真实硬件。</string>
+    <string name="dry_run_active_banner">模拟空刷测试模式已开启 (%1$s) · 仅内存协议演练，不写入真实设备</string>
+    <string name="storage_selector_label">目标手机存储介质类型</string>
+    <string name="btn_one_click_dry_run">一键模拟空刷测试</string>
+    <string name="btn_flash_dry_run">模拟烧录选中项 (%1$d)</string>
+
+    <string name="pipeline_title">一键自动化流水线</string>
+    <string name="stage_usb">USB 握手</string>
+    <string name="stage_sahara">Sahara 引导</string>
+    <string name="stage_firehose">Firehose 初始化</string>
+    <string name="stage_backup">核心分区备份</string>
+    <string name="stage_flash">固件烧录</string>
+    <string name="stage_verify">SHA-256 校验</string>
+    <string name="stage_reboot">安全重启</string>
+
+    <string name="section_unlock">Bootloader 解锁与槽位控制</string>
+    <string name="section_fastboot_tools">Fastboot 分区刷写与常用工具</string>
+    <string name="fb_partition_label">目标分区名（如 boot、init_boot_a、vbmeta、recovery）</string>
+    <string name="btn_fb_flash_part">选择镜像刷入</string>
+    <string name="btn_fb_erase_part">擦除分区</string>
+    <string name="btn_fb_device_info">查询解锁状态</string>
+    <string name="btn_fb_lock">回锁 BL</string>
+    <string name="btn_fb_slot_a">设为 A 槽</string>
+    <string name="btn_fb_slot_b">设为 B 槽</string>
+    <string name="btn_fb_reboot_bl">重启 Bootloader</string>
+    <string name="btn_fb_reboot_fb">重启 Fastbootd</string>
+    <string name="btn_fb_reboot_rec">重启 Recovery</string>
+    <string name="btn_fb_reboot_sys">正常重启系统</string>
+    <string name="fb_backup_note">注：Fastboot 协议本身不支持直接读回分区块，备份分区请切换/重启至 9008 EDL 模式后在下方 GPT 分区列表中执行备份。</string>
+    <string name="unlock_warning_title">确认解锁或危险操作</string>
+    <string name="unlock_warning_body">解锁或回锁 Bootloader / 擦除分区可能会清除设备数据或影响系统启动，请确认已备份 persist、modemst 与 devinfo 等核心分区。</string>
+    <string name="btn_fb_query">读取全部变量</string>
+    <string name="btn_fb_unlock">Flashing 解锁</string>
+    <string name="btn_fb_unlock_critical">解锁关键分区</string>
+    <string name="btn_fb_oem_unlock">OEM 解锁</string>
+    <string name="btn_fb_unlock_data">获取解锁 Token</string>
+    <string name="btn_fb_reboot_edl">重启至 9008 EDL</string>
+    <string name="btn_slot_a">EDL 设 A 槽重启</string>
+    <string name="btn_slot_b">EDL 设 B 槽重启</string>
+    <string name="section_partitions">GPT 分区管理（刷写 / 备份 / 擦除）</string>
+    <string name="btn_backup_folder">备份目录</string>
+    <string name="btn_backup_critical">一键备份核心分区</string>
+    <string name="btn_backup_one">备份</string>
+    <string name="btn_flash_one">刷写</string>
+    <string name="btn_erase_one">擦除</string>
+    <string name="search_partitions_hint">搜索分区（如 boot、persist、vbmeta）</string>
+    <string name="empty_partitions_tip">连接 9008 设备（或开启模拟空刷）并执行“握手并读取分区表”后即可管理、刷写与备份全部分区。</string>
+    <string name="backup_history_title">已校验备份记录</string>
+    <string name="critical_badge">核心</string>
+
+    <string name="logs_title">实时协议控制台</string>
+    <string name="cmd_window_title">QDL (Firehose XML) 命令窗口</string>
+    <string name="cmd_window_open">QDL 命令</string>
+    <string name="cmd_card_desc">直接执行 Firehose XML 底层协议指令（如 &lt;nop/&gt;、&lt;getstorageinfo/&gt;）</string>
+    <string name="cmd_input_hint">输入 Firehose XML 指令（如 &lt;nop/&gt;、help）</string>
+    <string name="fb_cmd_window_title">Fastboot 命令窗口</string>
+    <string name="fb_cmd_window_open">Fastboot 命令</string>
+    <string name="fb_cmd_card_desc">直接执行 Fastboot 终端指令（如 getvar:all、oem device-info、reboot-edl）</string>
+    <string name="fb_cmd_input_hint">输入 Fastboot 命令（如 getvar:all、help）</string>
+    <string name="fb_cmd_empty_tip">支持直接执行 Fastboot USB 指令。输入 help 查看示例，或点击上方快捷指令。</string>
+    <string name="cmd_run">执行</string>
+    <string name="cmd_clear">清空输出</string>
+    <string name="cmd_empty_tip">支持直接执行 Firehose XML 协议指令。输入 help 查看示例，或点击上方快捷指令。</string>
+    <string name="btn_copy_logs">复制</string>
+    <string name="btn_export_logs">导出 .log</string>
+    <string name="btn_clear_logs">清空</string>
+    <string name="logs_autoscroll">自动滚动</string>
+    <string name="logs_search_hint">筛选日志…</string>
+    <string name="logs_empty">等待 USB Host 与 QDL 协议事件输出…</string>
+    <string name="logs_copied">日志已复制到剪贴板</string>
+
+    <string name="settings_protocol">QDL 协议与安全策略</string>
+    <string name="setting_auto_verify">自动 SHA-256 校验</string>
+    <string name="setting_auto_verify_desc">烧录或备份完成后自动比对 SHA-256 摘要，防止写入损坏</string>
+    <string name="setting_auto_backup">一键刷机前自动备份核心分区</string>
+    <string name="setting_auto_backup_desc">自动备份 persist、modemst1/2 与 devinfo 防止基带或参数丢失</string>
+    <string name="setting_probe_ids">探测 Sahara HWID 与序列号</string>
+    <string name="setting_probe_ids_desc">上传引导前读取芯片 HWID 与 OEM 公钥哈希</string>
+    <string name="setting_storage_type">目标闪存介质</string>
+    <string name="setting_payload_size">Firehose 单包负载上限</string>
+    <string name="setting_dark_theme">精密暗夜工程主题</string>
+    <string name="section_drivers">已适配主流移动设备驱动</string>
+
+    <string name="drv_note_qcom_9008">原生支持通过 USB Host 进行 Sahara v2 + Firehose XML 线刷。</string>
+    <string name="drv_note_qcom_900e">处于 900E 诊断转储模式，请重启至 9008 EDL 模式后烧录。</string>
+    <string name="drv_note_fastboot">支持 Fastboot 解锁、变量读取及重启进入 9008 EDL。</string>
+    <string name="drv_note_xiaomi">识别到小米/红米 USB 接口，支持 Fastboot 解锁或 9008 线刷。</string>
+    <string name="drv_note_oneplus">识别到一加 USB 接口，支持 Fastboot 与高通 EDL 9008。</string>
+    <string name="drv_note_oppo">识别到 OPPO/真我 USB 接口，支持 Fastboot 与 EDL 协议。</string>
+    <string name="drv_note_samsung">识别到三星 Odin 下载模式（专有 Loke 协议）。</string>
+    <string name="drv_note_mtk">识别到联发科 BROM/Preloader 模式。</string>
+    <string name="drv_note_unisoc">识别到展锐 UNISOC U2S 刷机口。</string>
+    <string name="drv_note_generic">识别到通用 USB Bulk 传输接口。</string>
+
+    <string name="err_usb_perm_title">USB 访问权限被拒绝</string>
+    <string name="err_usb_perm_cause">系统拦截了对目标 USB 设备的访问，因用户拒绝或未确认权限弹窗。</string>
+    <string name="rec_usb_perm_1">点击“授权 USB 访问”并在系统弹窗中点击确定。</string>
+    <string name="rec_usb_perm_2">若未弹出提示，请重新插拔 Type-C OTG 连接线。</string>
+
+    <string name="err_usb_endpoint_title">未找到 USB Bulk 读写端点</string>
+    <string name="err_usb_endpoint_cause">目标设备未暴露可用的 QDL 或 Fastboot 块传输端点。</string>
+    <string name="rec_usb_endpoint_1">确认目标手机已进入 9008 EDL 或 Fastboot 模式，而非普通充电/MTP。</string>
+    <string name="rec_usb_endpoint_2">请更换支持高速数据传输的 USB-C 线材，避免使用纯充电线。</string>
+    <string name="rec_usb_endpoint_3">部分主控手机需在系统设置中手动开启“OTG 供电开关”。</string>
+
+    <string name="err_usb_timeout_title">USB 数据传输超时</string>
+    <string name="err_usb_timeout_cause">目标设备长时间未响应或 OTG 线缆接触不良导致链路中断。</string>
+    <string name="rec_usb_timeout_1">在设置中将 Firehose 负载上限调低至 128 KB 或 512 KB。</string>
+    <string name="rec_usb_timeout_2">检查 Type-C 接口是否松动，传输过程中勿晃动线缆。</string>
+    <string name="rec_usb_timeout_3">长按目标机电源+音量上下键 10 秒强制重启进 9008 重试。</string>
+
+    <string name="err_sahara_hello_title">Sahara Hello 握手超时</string>
+    <string name="err_sahara_hello_cause">目标芯片 PBL 未返回 Sahara HELLO 包，通常因设备已过握手窗口或已在 Firehose 状态。</string>
+    <string name="rec_sahara_1">长按电源+音量上下键黑屏后重新接入 USB 进入全新 9008 状态。</string>
+    <string name="rec_sahara_2">若此前已成功上传过引导，可直接执行烧录操作。</string>
+    <string name="rec_sahara_3">可在设置中关闭“探测 Sahara HWID”以兼容严格校验的芯片。</string>
+
+    <string name="err_sahara_prog_title">Firehose 引导文件被拒绝</string>
+    <string name="err_sahara_prog_cause">目标芯片拒绝了所选 .elf/.mbn 引导程序，可能签名不匹配或芯片型号不一致。</string>
+    <string name="rec_sahara_prog_1">请选择与目标机型芯片平台完全匹配的 prog_firehose*.elf 文件。</string>
+    <string name="rec_sahara_prog_2">确认零售加密机型是否需要原厂签名版/免授权引导。</string>
+
+    <string name="err_firehose_nak_title">Firehose 指令被拒绝 (NAK)</string>
+    <string name="err_firehose_nak_cause">Firehose 返回 NAK，常见原因为 UFS/eMMC 介质不符、扇区大小错误或分区写保护。</string>
+    <string name="rec_firehose_1">在设置中切换目标闪存介质（UFS 4096B / eMMC 512B）。</string>
+    <string name="rec_firehose_2">前往“实时日志”页面查看 Target 返回的具体 XML 错误原因。</string>
+    <string name="rec_firehose_3">调低负载上限并重新执行握手。</string>
+
+    <string name="err_verify_title">SHA-256 完整性校验失败</string>
+    <string name="err_verify_cause">烧录或备份读取的数据摘要与源文件不一致，继续重启可能导致变砖。</string>
+    <string name="rec_verify_1">切勿立即重启目标手机！请立刻重新烧录报错的对应分区。</string>
+    <string name="rec_verify_2">检查固件压缩包是否完整无损，并更换高质量数据线。</string>
+
+    <string name="err_parse_title">固件配置清单解析失败</string>
+    <string name="err_parse_cause">无法解析 rawprogram*.xml、patch*.xml 或 Android Sparse 镜像头部。</string>
+    <string name="rec_parse_1">请确保固件压缩包已完整解压后再选择目录。</string>
+    <string name="rec_parse_2">确认 rawprogram0.xml 与对应的 .img/.bin 文件处于同一目录下。</string>
+
+    <string name="err_unlock_title">Bootloader 解锁被拒绝</string>
+    <string name="err_unlock_cause">目标设备引导程序拒绝解锁命令，可能未开启 OEM 解锁或缺少厂商授权。</string>
+    <string name="rec_unlock_1">若系统仍可开机，请先在“开发者选项”中开启“OEM 解锁”。</string>
+    <string name="rec_unlock_2">摩托罗拉/小米/运营商定制机请先使用“获取解锁 Token”。</string>
+    <string name="rec_unlock_3">请在目标手机屏幕上使用音量键确认物理解锁提示。</string>
+
+    <string name="err_storage_title">文件读写权限异常</string>
+    <string name="err_storage_cause">系统文件选择器 (SAF) 无法打开或写入目标文件夹路径。</string>
+    <string name="rec_storage_1">请重新点击选择固件目录或备份目录并授予访问权限。</string>
+    <string name="rec_storage_2">确保当前主机手机剩余存储空间充足。</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Qualcomm EDL / Sahara / Diag (0x05C6 = 1478) -->
+    <usb-device vendor-id="1478" product-id="36872" /> <!-- 0x9008 QDL/EDL 9008 -->
+    <usb-device vendor-id="1478" product-id="36878" /> <!-- 0x900E Sahara -->
+    <usb-device vendor-id="1478" product-id="37009" /> <!-- 0x9091 Diag/9091 -->
+    <usb-device vendor-id="1478" product-id="36893" /> <!-- 0x901D Diag -->
+    <usb-device vendor-id="1478" /> <!-- Generic Qualcomm -->
+
+    <!-- Google / Android Fastboot & ADB (0x18D1 = 6353) -->
+    <usb-device vendor-id="6353" />
+
+    <!-- Xiaomi / Redmi / POCO (0x2717 = 10007) -->
+    <usb-device vendor-id="10007" />
+
+    <!-- OnePlus (0x2A70 = 10864) & OPPO / Realme (0x22D9 = 8921) -->
+    <usb-device vendor-id="10864" />
+    <usb-device vendor-id="8921" />
+
+    <!-- Samsung Odin / Download Mode (0x04E8 = 1256) -->
+    <usb-device vendor-id="1256" />
+
+    <!-- MediaTek BROM / Preloader (0x0E8D = 3725) -->
+    <usb-device vendor-id="3725" />
+
+    <!-- Motorola (0x22B8 = 8888), Sony (0x0FCE = 4046), ASUS (0x0B05 = 2821) -->
+    <usb-device vendor-id="8888" />
+    <usb-device vendor-id="4046" />
+    <usb-device vendor-id="2821" />
+
+    <!-- ZTE (0x19D2 = 6610), Lenovo (0x17EF = 6127), Nothing (0x2B0E = 11022), UNISOC (0x1782 = 6018) -->
+    <usb-device vendor-id="6610" />
+    <usb-device vendor-id="6127" />
+    <usb-device vendor-id="11022" />
+    <usb-device vendor-id="6018" />
+
+    <!-- Generic Vendor-Specific QDL/EDL Class 0xFF Subclass 0xFF -->
+    <usb-device class="255" subclass="255" />
+</resources>

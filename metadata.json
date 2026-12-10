@@ -1,0 +1,6 @@
+{
+  "name": "QDL 刷机工具",
+  "description": "基于开源 QDL 的免 Root 手机 USB OTG 线刷工具，支持高通 9008 Sahara/Firehose 烧录、Fastboot 解锁、GPT 分区备份与 SHA-256 自动校验",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
